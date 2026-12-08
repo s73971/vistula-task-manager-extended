@@ -2,10 +2,11 @@
 
 Practical Assignment – Advanced Task Manager & Team Collaboration · Team Project – IT · Vistula University
 
-- **Student ID:** 73502
-- **Live application:** https://dastan73502.github.io/vistula-task-manager-extended/
-- **Statistics page:** https://dastan73502.github.io/vistula-task-manager-extended/statistics.html
-- **Application info:** https://dastan73502.github.io/vistula-task-manager-extended/info.json
+- **Student ID:** 73971
+- **Team:** joint project with Dastan Zharylkassyn (73502); the application code is shared, each of us deploys it with their own Supabase database
+- **Live application:** https://s73971.github.io/vistula-task-manager-extended/
+- **Statistics page:** https://s73971.github.io/vistula-task-manager-extended/statistics.html
+- **Application info:** https://s73971.github.io/vistula-task-manager-extended/info.json
 
 ## Features
 
@@ -112,7 +113,7 @@ Example response:
 
 ## Team collaboration (Pull Requests)
 
-Partner: Sultan, student ID 73971 (GitHub `s73971`).
+Partner: Dastan Zharylkassyn, student ID 73502 (GitHub `dastan73502`).
 
-- Partner's Pull Request with `statistics.html` in this repository (merged): https://github.com/dastan73502/vistula-task-manager-extended/pull/1
-- My Pull Request with `statistics.html` in the partner's repository (merged): https://github.com/s73971/vistula-task-manager-extended/pull/1
+- Partner's Pull Request with `statistics.html` in this repository: _link will be added once opened_
+- My Pull Request with `statistics.html` in the partner's repository (merged): https://github.com/dastan73502/vistula-task-manager-extended/pull/1
