@@ -115,5 +115,5 @@ Example response:
 
 Partner: Dastan Zharylkassyn, student ID 73502 (GitHub `dastan73502`).
 
-- Partner's Pull Request with `statistics.html` in this repository: _link will be added once opened_
+- Partner's Pull Request with `statistics.html` in this repository (merged): https://github.com/s73971/vistula-task-manager-extended/pull/1
 - My Pull Request with `statistics.html` in the partner's repository (merged): https://github.com/dastan73502/vistula-task-manager-extended/pull/1
